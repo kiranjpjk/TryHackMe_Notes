@@ -1,0 +1,4 @@
+- Unlocking the potential of your first few commands by introducing you to using flags and arguments
+- Advancing your knowledge of the filesystem to perform some more useful commands such as copying and moving files
+- Discovering how access to files and folders is managed and how we can determine our access.
+- Running your first few scripts and executables!

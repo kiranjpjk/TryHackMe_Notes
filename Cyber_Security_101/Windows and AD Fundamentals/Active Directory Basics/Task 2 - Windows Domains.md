@@ -5,3 +5,13 @@
 Advantages of Windows domain:
 * `Centralised identity management`
 * `Managing security policies`
+
+***Answer the questions below***
+
+In a Windows domain, credentials are stored in a centralised repository called...
+	`Active Directory`
+Correct Answer
+
+The server in charge of running the Active Directory services is called...
+	`Domain Controller`
+Correct Answer

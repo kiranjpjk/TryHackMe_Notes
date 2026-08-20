@@ -23,3 +23,13 @@ Since we are tidying up our AD, let's create two separate OUs for `Workstation
 ![final OU structure](https://cdn-images.tryhackme.com/user-uploads/5ed5961c6276df568891c3ea/room-content/09405010962071f21c6dee7b4eb8c59a.png)
 
 Now, move the personal computers and laptops to the Workstations OU and the servers to the Servers OU from the Computers container. Doing so will allow us to configure policies for each OU later.
+
+***Answer the questions below***
+
+After organising the available computers, how many ended up in the Workstations OU?
+	`7`
+Correct Answer
+
+Is it recommendable to create separate OUs for Servers and Workstations? (yay/nay)
+	`yay`
+Correct Answer

@@ -87,4 +87,15 @@ Let's create a new GPO, call it `Auto Lock Screen`, and edit it. The policy to 
 
 We will set the inactivity limit to 5 minutes so that computers get locked automatically if any user leaves their session open. After closing the GPO editor, we will link the GPO to the root domain by dragging the GPO to it:
 
+
 ![Linking Auto Lock Screen GPO](https://cdn-images.tryhackme.com/user-uploads/5ed5961c6276df568891c3ea/room-content/fcfc77d126991ffee8c927202b4dde37.png)
+
+***Answer the questions below***
+
+What is the name of the network share used to distribute GPOs to domain machines?
+	`sysvol`
+Correct Answer
+
+Can a GPO be used to apply settings to users and computers? (yay/nay)
+	`yay`
+Correct Answer

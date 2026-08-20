@@ -65,3 +65,17 @@ You are probably wondering why we have both groups and OUs. While both are used 
 
 - **OUs** are handy for **applying policies** to users and computers, which include specific configurations that pertain to sets of users depending on their particular role in the enterprise. Remember, a user can only be a member of a single OU at a time, as it wouldn't make sense to try to apply two different sets of policies to a single user.
 - **Security Groups**, on the other hand, are used to **grant permissions over resources**. For example, you will use groups if you want to allow some users to access a shared folder or network printer. A user can be a part of many groups, which is needed to grant access to multiple resources.
+
+***Answer the questions below***
+
+Which group normally administrates all computers and resources in a domain?
+	`Domain Admins`
+Correct Answer
+
+What would be the name of the machine account associated with a machine named TOM-PC?
+	`TOM-PC$`
+Correct Answer
+
+Suppose our company creates a new department for Quality Assurance. What type of containers should we use to group all Quality Assurance users so that policies can be applied consistently to them?
+	`Organizational Units`
+Correct Answer

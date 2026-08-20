@@ -41,3 +41,13 @@ Click OK, and on the next step, select the following option:
 ![Delegating password resets](https://cdn-images.tryhackme.com/user-uploads/5ed5961c6276df568891c3ea/room-content/3f81df2b38e35ca5729aee7a76c6b220.png)
 
 Click next a couple of times, and now Phillip should be able to reset passwords for any user in the sales department. While you'd probably want to repeat these steps to delegate the password resets of the Marketing and Management departments, we'll leave it here for this task. You are free to continue to configure the rest of the OUs if you so desire.
+
+***Answer the questions below***
+
+What was the flag found on Sophie's desktop?
+	`THM{thanks_for_contacting_support}`
+Correct Answer
+
+The process of granting privileges to a user over some OU or other AD Object is called...
+	`delegation`
+Correct Answer

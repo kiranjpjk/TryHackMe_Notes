@@ -58,3 +58,17 @@ As a little side project try building on your previous project of a biography ma
 Given the array please answer the following questions
 
 `cars=('honda' 'audi' 'bmw' 'tesla')`
+
+***Answer the questions below***
+
+What would be the command to print audi to the screen using indexing.  
+	`echo "${cars[1]}"`
+Correct Answer
+
+If we wanted to remove tesla from the array how would we do so?  
+	`unset cars[3]`
+Correct Answer
+
+How could we insert a new value called toyota to replace tesla?  
+	`cars[3]='toyota'`
+Correct Answer

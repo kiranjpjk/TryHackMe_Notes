@@ -3,6 +3,7 @@ Before issuing commands, we should note that we can only issue the commands with
 
 
 Terminal
+```
 `C:\>set`
 	`ALLUSERSPROFILE=C:\ProgramData`
 	`[...]`
@@ -11,7 +12,7 @@ Terminal
 	`OS=Windows_NT`
 	`Path=C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;C:\Users\strategos\AppData\Local\Microsoft\WindowsApps;`
 `[...]
-
+```
 Let’s use the ver command to determine the operating system (OS) version. The terminal below shows an example output.
 
 Terminal
@@ -21,6 +22,7 @@ Terminal
 Enough warming up. Let’s discover more in-depth information about the system. We can run the systeminfo command to list various information about the system such as OS information, system details, processor and memory. The terminal below shows a snippet of the displayed output.
 
 Terminal
+```
 `C:\>systeminfo`
 	
 	`Host Name:                 WIN-SRV-2019`
@@ -30,6 +32,7 @@ Terminal
 	`OS Configuration:          Standalone Server`
 	`OS Build Type:             Multiprocessor Free`
 `[...]`
+```
 Before moving on, it is good to mention a couple of tricks.
 
 First, you can pipe it through more if the output is too long. Then, you can view it page after page by pressing the space bar button. To demonstrate this, try running driverquery and compare it with running driverquery | more. In the latter, you can display the output page by page and you can exit it using CTRL + C.

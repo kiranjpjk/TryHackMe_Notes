@@ -3,7 +3,7 @@ We will now look at one of the main features of bash and that's using parameters
 We will firstly  look at parameters specified using the command line when running the file. These come in many forms but often have the "$" prefix because a parameter is still a variable.
 
 Let's start by declaring a parameter that is going to be our first argument when running our bash script.
-	 `namw=$1`
+	 `name=$1`
 	`echo $name`
                                                                      
 We now run our script with `./example.sh Alex`
